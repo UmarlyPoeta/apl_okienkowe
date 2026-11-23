@@ -1,6 +1,7 @@
 package com.patryk;
 
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -12,6 +13,10 @@ public class StorageManager {
         Branch temp = new Branch(name, capacity);
 
         oddzialy.put(name, temp);
+    }
+
+    Collection<Branch> getBranches() {
+        return oddzialy.values();
     }
 
     Branch getBranch(String name) {

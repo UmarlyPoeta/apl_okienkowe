@@ -45,6 +45,18 @@ public class Laptop implements Comparable<Laptop> {
         return cena;
     }
 
+    public int getRamGb() {
+        return ramGb;
+    }
+
+    public int getBatteryHealth() {
+        return batteryHealth;
+    }
+
+    public void setPrice(double cena) {
+        this.cena = cena;
+    }
+
     public void setCondition(LaptopCondition condition) {
         this.condition = condition;
     }
