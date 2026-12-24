@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+  <session-factory>
+    <!-- baza H2 zapisywana w pliku data/laptop_store.mv.db (względem katalogu uruchomienia) -->
+    <property name="hibernate.connection.url">jdbc:h2:./data/laptop_store</property>
+    <property name="hibernate.connection.username">sa</property>
+    <property name="hibernate.connection.password"></property>
+
+    <!-- tabele powstają na podstawie adnotacji w klasach encyjnych -->
+    <property name="hibernate.hbm2ddl.auto">update</property>
+
+    <!-- true wypisuje w konsoli wygenerowany SQL -->
+    <property name="hibernate.show_sql">false</property>
+    <property name="hibernate.format_sql">true</property>
+
+    <mapping class="com.patryk.Branch"/>
+    <mapping class="com.patryk.Laptop"/>
+    <mapping class="com.patryk.Rating"/>
+  </session-factory>
+</hibernate-configuration>
